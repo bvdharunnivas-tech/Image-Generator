@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Vision | Premium Image Generator</title>
+    <meta name="description" content="Generate high-quality, accurate images using advanced AI. Modern glassmorphism design.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo-section">
+                <div class="logo-icon">
+                    <i class="fas fa-wand-magic-sparkles"></i>
+                </div>
+                <div class="logo-text">
+                    <h1>AI Vision</h1>
+                </div>
+            </div>
+            <div class="header-actions">
+                <button class="setting-item" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </header>
+
+        <main>
+            <section class="hero-section">
+                <h2>Create Your Vision</h2>
+                <p>Enter a prompt and watch AI bring it to life with stunning accuracy.</p>
+                
+                <div class="prompt-container">
+                    <input type="text" id="promptInput" class="prompt-input" placeholder="A futuristic city with floating neon gardens..." autocomplete="off">
+                    <button id="generateBtn" class="generate-btn">
+                        <span>Generate</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+
+                <div class="settings-bar">
+                    <div class="setting-item">
+                        <i class="fas fa-expand"></i>
+                        <select id="aspectRatio">
+                            <option value="square">Square (1:1)</option>
+                            <option value="landscape">Landscape (16:9)</option>
+                            <option value="portrait">Portrait (3:4)</option>
+                        </select>
+                    </div>
+                    <div class="setting-item">
+                        <i class="fas fa-palette"></i>
+                        <select id="imageStyle">
+                            <option value="">Default Style</option>
+                            <option value="cinematic">Cinematic</option>
+                            <option value="anime">Anime</option>
+                            <option value="realistic">Realistic</option>
+                            <option value="digital-art">Digital Art</option>
+                            <option value="oil-painting">Oil Painting</option>
+                        </select>
+                    </div>
+                    <div class="setting-item" id="historyBtn">
+                        <i class="fas fa-history"></i>
+                        <span>Recent</span>
+                    </div>
+                </div>
+            </section>
+
+            <section id="resultSection" class="result-section">
+                <!-- Generated images will appear here -->
+            </section>
+        </main>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
